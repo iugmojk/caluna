@@ -5,7 +5,7 @@
 Caluna copies selected Apple iCloud calendars to Google Calendar so that services compatible only with Google Calendar (or Slack) can access them, while Apple Calendar remains your primary calendar application and iCloud remains the source of truth.
 
 [![Python 3.13](https://img.shields.io/badge/python-3.13-blue.svg)](https://www.python.org/downloads/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![License: PolyForm Strict 1.0.0](https://img.shields.io/badge/License-PolyForm%20Strict%201.0.0-blue.svg)](LICENSE)
 [![Code style: ruff](https://img.shields.io/badge/code%20style-ruff-000000.svg)](https://github.com/astral-sh/ruff)
 
 ---
@@ -154,7 +154,9 @@ uv run pre-commit install
 
 ## License
 
-[MIT](LICENSE)
+[PolyForm Strict 1.0.0](LICENSE)
+
+Copyright (c) 2026 Caluna Contributors
 
 ---
 
