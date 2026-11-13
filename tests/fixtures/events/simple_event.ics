@@ -1,0 +1,12 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Synthetic Caluna//EN
+BEGIN:VEVENT
+UID:synth-uid-simple-001
+SUMMARY:Synthetic Test Meeting
+DTSTART:20250115T140000Z
+DTEND:20250115T150000Z
+DESCRIPTION:This is a synthetic test event for unit testing.
+LOCATION:Test Room 42
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,71 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+build/
+dist/
+wheels/
+*.egg-info/
+*.egg
+.eggs/
+
+# Virtual environments
+.venv
+venv/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Testing
+.coverage
+htmlcov/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Distribution
+*.tar.gz
+*.whl
+
+# === SECURITY: Never commit credentials or tokens ===
+# Google OAuth credentials, service accounts and tokens
+client_secret*.json
+*token*.json
+*credentials*.json
+*service_account*.json
+*service-account*.json
+*.pem
+*.key
+*.p12
+
+# Caluna local data (SQLite DB, logs)
+*.db
+*.sqlite
+*.sqlite3
+*.db-*
+*.sqlite-*
+*.sqlite3-*
+*.log
+*.log.*
+*.bundle
+*.backup*
+
+# Environment files with secrets
+.env
+.env.*
+*.env
+!.env.example
+
+# User config that may contain personal data
+config.toml
+!examples/config.example.toml

@@ -1,0 +1,9 @@
+[caluna]
+sync_interval_seconds = 300
+
+[[mappings]]
+name = "test-minimal"
+source_calendar = "Synthetic Min Cal"
+
+[mappings.destination]
+display_name = "Test - Minimal Dest"

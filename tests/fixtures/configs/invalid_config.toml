@@ -1,0 +1,5 @@
+[caluna]
+sync_interval_seconds = "not-a-number"
+
+[[mappings]]
+name = "test-invalid"

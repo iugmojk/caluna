@@ -1,0 +1,40 @@
+[caluna]
+sync_interval_seconds = 300
+log_level = "info"
+
+[icloud]
+username = "test@example.com"
+server = "caldav.icloud.com"
+
+[google]
+client_secrets_file = "test_client_secret.json"
+
+[[mappings]]
+name = "test-work"
+source_calendar = "Synthetic Work Calendar"
+
+[mappings.destination]
+display_name = "Test - iCloud Work"
+
+[mappings.rules]
+title = "copy"
+description = "copy"
+location = "copy"
+reminders = "copy"
+notes = "copy"
+color = "copy"
+
+[[mappings]]
+name = "test-personal"
+source_calendar = "Synthetic Personal Calendar"
+
+[mappings.destination]
+display_name = "Test - Personal Busy"
+
+[mappings.rules]
+title = "replace:Busy"
+description = "remove"
+location = "remove"
+reminders = "remove"
+notes = "remove"
+color = "remove"

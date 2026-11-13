@@ -1,0 +1,29 @@
+# Caluna Example Configuration
+[caluna]
+sync_interval_seconds = 300
+log_level = "info"
+
+[icloud]
+username = "test@example.com"
+server = "caldav.icloud.com"
+
+# Google → Apple: copy a Google calendar into a regular iCloud calendar.
+# source: Google calendar id (the address, for the main calendar) or name.
+# target: an iCloud calendar created beforehand and dedicated to the copy.
+# [[icloud.from_google]]
+# source = "someone@gmail.example"
+# target = "Google"
+
+[google]
+client_secrets_file = "client_secret.json"
+
+[[mappings]]
+name = "synthetic-work"
+source_calendar = "Synthetic Work"
+
+[mappings.destination]
+display_name = "Synthetic iCloud Work"
+
+[mappings.rules]
+title = "copy"
+description = "remove"
