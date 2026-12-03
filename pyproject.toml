@@ -33,7 +33,7 @@ dependencies = [
 caluna = "caluna.cli:main"
 
 [project.urls]
-Repository = "https://github.com/caluna/caluna"
+Repository = "https://github.com/iugmojk/caluna"
 
 [build-system]
 requires = ["hatchling"]

@@ -1,18 +1,7 @@
-# Setup Guide
+# Setup guide
 
-## Prerequisites
-- Python 3.13
-- `uv` package manager
+Follow the [quick start](../README.md#quick-start) to install Caluna on Windows, configure a single calendar and preview the first synchronization.
 
-## Installation
-```bash
-git clone https://github.com/iugmojk/caluna.git
-cd caluna
-uv sync
-```
-
-## Quick Start
-1. Configure your sources and destinations in the configuration file.
-2. Run the synchronization engine.
-
-See [configuration.md](configuration.md) for detailed configuration options.
+- [iCloud setup](icloud-setup.md) explains how to generate and store an app-specific password.
+- [Google setup](google-setup.md) explains how to create a desktop OAuth client and authorize Caluna.
+- [Configuration reference](configuration.md) covers calendar mappings, subscriptions and copies to iCloud.
