@@ -48,7 +48,8 @@ def test_refreshed_token_is_saved_atomically_with_private_permissions(tmp_path, 
     flow = mocker.patch("caluna.auth.google_auth.InstalledAppFlow")
     assert GoogleAuth(GoogleConfig()).get_credentials() is creds
     assert json.loads(path.read_text()) == {"synthetic": "new"}
-    assert path.stat().st_mode & 0o777 == 0o600
+    if os.name == 'posix':
+        assert path.stat().st_mode & 0o777 == 0o600
     assert list(tmp_path.glob(".caluna-token-*")) == []
     flow.from_client_secrets_file.assert_not_called()
 

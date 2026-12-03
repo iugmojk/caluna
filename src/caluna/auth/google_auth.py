@@ -176,7 +176,7 @@ class GoogleAuth:
                 token_path.parent.mkdir(parents=True, exist_ok=True)
                 temporary_path = None
                 try:
-                    # NamedTemporaryFile is private (0600) from creation onward.
+                    # NamedTemporaryFile uses mode 0600 on POSIX.
                     with tempfile.NamedTemporaryFile(
                         mode="w", encoding="utf-8", dir=token_path.parent,
                         prefix=".caluna-token-", delete=False,

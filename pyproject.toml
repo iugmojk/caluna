@@ -1,7 +1,7 @@
 [project]
 name = "caluna"
 version = "0.1.0"
-description = "A free, local and highly configurable calendar synchronization bridge. Copies selected Apple iCloud calendars to Google Calendar."
+description = "Local calendar synchronization between iCloud and Google Calendar."
 readme = "README.md"
 license = "GPL-3.0-only"
 license-files = ["LICENSE"]

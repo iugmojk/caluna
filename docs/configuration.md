@@ -2,6 +2,10 @@
 
 Start with the [example TOML file](../examples/config.example.toml). Use `--config` to choose a file explicitly. Otherwise, Caluna searches the current directory for `config.toml`, then `%LOCALAPPDATA%\Caluna` on Windows. The SQLite database is stored beside the configuration.
 
+## General settings
+
+The example file has a `[caluna]` section with `sync_interval_seconds` and `log_level`. Caluna reads these values but does not use them yet: the CLI logs at the `INFO` level, and `caluna schedule install` runs every 15 minutes.
+
 ## Calendars selected individually
 
 `caluna sync` runs the mappings you configure. Add one `[[mappings]]` entry for each source you want to copy.
